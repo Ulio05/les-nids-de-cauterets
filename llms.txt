@@ -2,7 +2,7 @@
 
 > Deux studios cosy au cœur de Cauterets (Hautes-Pyrénées), pensés pour des week-ends de ski sans contrainte : on pose la voiture, on chausse les skis, et la télécabine du Lys est à une minute à pied. Le soir, raclette au chaud dans un intérieur tout en bois, puis bains d’eau thermale à quelques pas. Jusqu’à 4 voyageurs par studio, arrivée autonome, linge fourni, parking gratuit, des hôtes Superhôtes notés 4,81 et 4,75 sur 5.
 
-Le site est une page unique ; chaque section a son ancre (#accueil, #nid-isard, #nid-marmottes, #histoire, #reserver). La réservation se fait en direct via le moteur Autonomya intégré à la page #reserver. Les questions passent par le formulaire en bas de page, avec réponse par e-mail.
+Le site compte une page par logement, une page sur Cauterets et une page de réservation. La réservation se fait en direct via le moteur Autonomya intégré à la page Réserver. Les questions passent par le formulaire en bas de page, avec réponse par e-mail.
 
 ## Pourquoi choisir Les Nids pour un week-end de ski
 
@@ -15,8 +15,8 @@ Le site est une page unique ; chaque section a son ancre (#accueil, #nid-isard, 
 
 ## Les studios
 
-- [Le Nid d’Isard](https://lesnidsdecauterets.com/#nid-isard): le repaire des skieurs. À 1 minute à pied des télécabines, ce studio chaleureux en bois, décoré d’une grande fresque de télécabine, offre un balcon privatif pour respirer l’air de la montagne. Couchages pour 4 : un lit double de 160 cm et deux lits superposés de 80 cm avec matelas à mémoire de forme (lit bébé disponible). Cuisine complète avec lave-vaisselle, machine Tassimo et appareil à raclette. Centre-ville, thermes et office de tourisme à 4 minutes. Note voyageurs 4,81/5 (16 avis), Superhôte.
-- [Le Nid des Marmottes](https://lesnidsdecauterets.com/#nid-marmottes): le cocon au calme. Studio rénové en rez-de-chaussée, niché sur une cour intérieure : pas de bruit de circulation, seulement les cloches de l’église. Couchages pour 4 en mezzanine : un lit double de 160 cm et deux lits simples de 80 cm (lit bébé disponible). Cuisine équipée avec four, lave-vaisselle, Tassimo et appareil à raclette. À 30 secondes des commerces et restaurants, 5 minutes des télécabines ; table et chaises dans la cour aux beaux jours. Note voyageurs 4,75/5 (8 avis), Superhôte.
+- [Le Nid d’Isard](https://lesnidsdecauterets.com/nid-isard/): le repaire des skieurs. À 1 minute à pied des télécabines, ce studio chaleureux en bois, décoré d’une grande fresque de télécabine, offre un balcon privatif pour respirer l’air de la montagne. Couchages pour 4 : un lit double de 160 cm et deux lits superposés de 80 cm avec matelas à mémoire de forme (lit bébé disponible). Cuisine complète avec lave-vaisselle, machine Tassimo et appareil à raclette. Centre-ville, thermes et office de tourisme à 4 minutes. Note voyageurs 4,81/5 (16 avis), Superhôte.
+- [Le Nid des Marmottes](https://lesnidsdecauterets.com/nid-marmottes/): le cocon au calme. Studio rénové en rez-de-chaussée, niché sur une cour intérieure : pas de bruit de circulation, seulement les cloches de l’église. Couchages pour 4 en mezzanine : un lit double de 160 cm et deux lits simples de 80 cm (lit bébé disponible). Cuisine équipée avec four, lave-vaisselle, Tassimo et appareil à raclette. À 30 secondes des commerces et restaurants, 5 minutes des télécabines ; table et chaises dans la cour aux beaux jours. Note voyageurs 4,75/5 (8 avis), Superhôte.
 
 ## Informations pratiques
 
@@ -29,7 +29,7 @@ Le site est une page unique ; chaque section a son ancre (#accueil, #nid-isard, 
 
 ## Réserver
 
-- [Réserver en direct](https://lesnidsdecauterets.com/#reserver): disponibilités, tarifs et paiement en ligne.
+- [Réserver en direct](https://lesnidsdecauterets.com/reserver/): disponibilités, tarifs et paiement en ligne.
 - [Moteur de réservation Autonomya](https://les-nids-de-cauterets.booking.autonomya.fr/): accès direct au même calendrier.
 
 ## Cauterets, été comme hiver
@@ -38,7 +38,7 @@ Le site est une page unique ; chaque section a son ancre (#accueil, #nid-isard, 
 - [Ouverture des pistes en direct](https://www.cauterets.com/live/ouverture-des-pistes/)
 - [Ski de fond, raquettes et luge au Pont d’Espagne](https://www.cauterets.com/pont-d-espagne-hiver-ski-fond-raquettes/)
 - [Bains du Rocher](https://www.bains-rocher.fr/): détente en eau thermale après le ski.
-- [Cauterets, ville d’eaux](https://lesnidsdecauterets.com/#histoire): histoire des thermes et activités d’été (Pont d’Espagne, lac de Gaube, randonnées).
+- [Cauterets, ville d’eaux](https://lesnidsdecauterets.com/cauterets/): histoire des thermes et activités d’été (Pont d’Espagne, lac de Gaube, randonnées).
 - [Office de tourisme de Cauterets](https://www.cauterets.com/)
 
 ## Optional

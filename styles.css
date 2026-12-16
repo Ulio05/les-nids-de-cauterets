@@ -288,14 +288,6 @@ nav a.lien[aria-current="page"]::before {
     }
 }
 
-.page {
-    display: none
-}
-
-.page.actif {
-    display: block
-}
-
 /* Images : pour ajouter une photo, mettez style="--photo:url('...')" sur l’élément .img (et supprimez le <span>) */
 .img {
     position: relative;
@@ -1060,4 +1052,10 @@ footer nav.pied-nav {
     * {
         transition: none !important
     }
+}
+/* Liens externes hors des cartes d’activités */
+.liens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem
 }
