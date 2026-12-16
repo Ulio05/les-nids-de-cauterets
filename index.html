@@ -25,7 +25,7 @@
   <header>
     <div class="bar">
       <a class="marque" href="#accueil" aria-label="Les Nids de Cauterets, accueil">
-        <span class="logo">Logo</span>
+        <img class="logo" src="images/logo-picto.png" alt="" width="288" height="160">
         <span class="nom">Les Nids<br>de Cauterets</span>
       </a>
       <nav aria-label="Navigation principale">
@@ -43,8 +43,7 @@
   <main>
     <!-- ACCUEIL -->
     <section class="page" id="accueil">
-      <!-- IMAGE HERO : ajoutez style="--photo:url('...')" sur la ligne suivante et supprimez le <span> -->
-      <div class="img hero"><span>Image principale à ajouter</span>
+      <div class="img hero" style="--photo:url('images/lac-de-gaube-reflet.jpg')">
         <div class="wrap">
           <h1>Votre nid au cœur des Pyrénées.</h1>
           <div class="sous">Deux studios au centre de Cauterets</div>
@@ -72,7 +71,7 @@
           </div>
           <div class="cartes">
             <a href="#nid-isard">
-              <div class="img carte-img"><span>Photo à ajouter</span>
+              <div class="img carte-img" style="--photo:url('images/isard/sejour-carte.jpg')">
                 <h3>Le Nid d’Isard</h3>
                 <div class="sl">4 voyageurs · Balcon privatif</div>
                 <div class="bas"><span class="t">À 1 minute des télécabines.</span><span class="rond"><svg>
@@ -81,7 +80,7 @@
               </div>
             </a>
             <a href="#nid-marmottes">
-              <div class="img carte-img"><span>Photo à ajouter</span>
+              <div class="img carte-img" style="--photo:url('images/marmottes/cuisine-sejour.jpg')">
                 <h3>Le Nid des Marmottes</h3>
                 <div class="sl">4 voyageurs · Studio rénové</div>
                 <div class="bas"><span class="t">Au calme, sur cour intérieure.</span><span class="rond"><svg>
@@ -93,7 +92,7 @@
         </div>
 
         <div class="moitie">
-          <div class="img"><span>Photo à ajouter</span></div>
+          <div class="img" style="--photo:url('images/cauterets-toits.jpg')" role="img" aria-label="Les toits d’ardoise de Cauterets"></div>
           <div class="texte">
             <div class="etiq">Sur place</div>
             <h2>Plus qu’un séjour.<br>Une vraie pause.</h2>
@@ -116,7 +115,7 @@
         </div>
       </div>
 
-      <div class="img appel sombre"><span>Image à ajouter</span>
+      <div class="img appel sombre" style="--photo:url('images/lac-bleu-ilheou.jpg')">
         <div class="wrap">
           <div>
             <div class="etiq">Préparez votre séjour</div>
@@ -141,7 +140,7 @@
           </div>
         </div>
         <div class="wrap">
-          <div class="img bandeau"><span>Image principale du logement</span></div>
+          <div class="img bandeau" style="--photo:url('images/isard/sejour.jpg')" role="img" aria-label="Le séjour du Nid d’Isard"></div>
         </div>
         <div class="wrap">
           <div class="fiche">
@@ -228,7 +227,7 @@
           </div>
         </div>
         <div class="wrap">
-          <div class="img bandeau"><span>Image principale du logement</span></div>
+          <div class="img bandeau" style="--photo:url('images/marmottes/cuisine-sejour.jpg')" role="img" aria-label="La cuisine et le séjour du Nid des Marmottes"></div>
         </div>
         <div class="wrap">
           <div class="fiche">
@@ -243,12 +242,12 @@
               <p>Situé en rez-de-chaussée, en deuxième ligne sur une cour intérieure, le studio offre silence et confort
                 : pas de bruit de circulation, seulement les cloches de l’église.</p>
               <div class="galerie">
-                <div class="img"><span>Salon</span></div>
-                <div class="img"><span>Mezzanine</span></div>
-                <div class="img"><span>Cuisine</span></div>
-                <div class="img"><span>Cour</span></div>
-                <div class="img"><span>Salle de bain</span></div>
-                <div class="img"><span>Photo</span></div>
+                <div class="img"><img src="images/marmottes/sejour.jpg" alt="Séjour" loading="lazy"></div>
+                <div class="img"><img src="images/marmottes/cuisine.jpg" alt="Cuisine" loading="lazy"></div>
+                <div class="img"><img src="images/marmottes/coin-repas.jpg" alt="Coin repas" loading="lazy"></div>
+                <div class="img"><img src="images/marmottes/mezzanine.jpg" alt="Mezzanine" loading="lazy"></div>
+                <div class="img"><img src="images/marmottes/salle-de-bain.jpg" alt="Salle de bain" loading="lazy"></div>
+                <div class="img"><img src="images/marmottes/cour.jpg" alt="Cour intérieure" loading="lazy"></div>
               </div>
               <div class="detail">
                 <h3>Couchages</h3>
@@ -316,7 +315,7 @@
           </div>
         </div>
         <div class="wrap">
-          <div class="img bandeau"><span>Image de Cauterets</span></div>
+          <div class="img bandeau" style="--photo:url('images/cauterets-vue-aerienne.jpg')" role="img" aria-label="Vue sur Cauterets et ses thermes"></div>
         </div>
         <div class="wrap" style="padding-top:3.5rem;padding-bottom:5rem">
           <h2>L’histoire des thermes</h2>
@@ -334,33 +333,128 @@
             <p>Les thermes sont toujours en activité, avec des soins et un espace de bien-être. Les deux studios sont à
               quelques minutes à pied.</p>
           </div>
-          <h2>Les activités autour de Cauterets</h2>
+          <h2 id="que-faire">Que faire à Cauterets ?</h2>
+          <p>Été comme hiver, les deux nids sont un point de départ idéal : tout ce qui suit est à quelques minutes à pied
+            ou en voiture.</p>
           <div class="activites">
-            <div>
-              <h3>Pont d’Espagne</h3>
-              <p>Cascades et départ de randonnées dans le Parc national des Pyrénées.</p>
-            </div>
-            <div>
-              <h3>Lac de Gaube</h3>
-              <p>Une marche vers l’un des lacs les plus connus des Pyrénées.</p>
-            </div>
-            <div>
-              <h3>Ski et neige</h3>
-              <p>Station de ski en hiver, avec les télécabines à deux pas des studios.</p>
-            </div>
-            <div>
-              <h3>Thermes et bien-être</h3>
-              <p>Soins et détente après une journée en montagne.</p>
-            </div>
-            <div>
-              <h3>Randonnée</h3>
-              <p>Sentiers pour tous les niveaux, du tour de lac aux sommets.</p>
-            </div>
-            <div>
-              <h3>Dans le village</h3>
-              <p>Commerces, restaurants et animations accessibles à pied.</p>
-            </div>
+            <article class="activite">
+              <div class="img" style="--photo:url('images/pont-d-espagne.jpg')" role="img" aria-label="Le gave du Marcadau près du Pont d’Espagne"></div>
+              <div class="corps">
+                <div class="saison">Été · Hiver</div>
+                <h3>Le Pont d’Espagne</h3>
+                <p>Le site emblématique de la vallée : une succession de cascades spectaculaires, des forêts de pins à crochets et le point de départ des plus belles balades du Parc national des Pyrénées.</p>
+                <ul>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>À 8 km du village, navette en saison</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Promenade facile autour des cascades</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>En hiver : ski de fond, raquettes et luge</li>
+                </ul>
+                <div class="liens">
+                <a class="ext" href="https://www.cauterets.com/nos-tops/le-pont-despagne/" target="_blank" rel="noopener">Le Pont d’Espagne <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/organiser-son-sejour/se-deplacer-a-cauterets/navette-pont-despagne/" target="_blank" rel="noopener">Navette <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="activite">
+              <div class="img" style="--photo:url('images/lac-de-gaube.jpg')" role="img" aria-label="Le lac de Gaube et le Vignemale"></div>
+              <div class="corps">
+                <div class="saison">Été</div>
+                <h3>Le lac de Gaube</h3>
+                <p>Depuis le Pont d’Espagne, un télésiège puis une courte marche mènent à ce lac d’altitude dominé par la face nord du Vignemale, le plus haut sommet des Pyrénées françaises.</p>
+                <ul>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Environ 1 h de marche, ou 20 min avec le télésiège</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Accessible en famille</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Pique-nique et barque sur le lac</li>
+                </ul>
+                <div class="liens">
+                <a class="ext" href="https://www.cauterets.com/nos-tops/le-lac-de-gaube-sa-vallee/" target="_blank" rel="noopener">Le lac de Gaube <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/nos-tops/le-vignemale/" target="_blank" rel="noopener">Le Vignemale <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="activite">
+              <div class="img vide"></div>
+              <div class="corps">
+                <div class="saison">Hiver</div>
+                <h3>Ski au Cirque du Lys</h3>
+                <p>Le domaine skiable de Cauterets, réputé pour son enneigement, se rejoint en télécabine depuis le centre du village. Pistes pour tous les niveaux, snowpark et zones ludiques.</p>
+                <ul>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Télécabine du Lys : 1 min du Nid d’Isard</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Écoles de ski, location de matériel, garderie</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Saison habituelle : de décembre à avril</li>
+                </ul>
+                <div class="liens">
+                <a class="ext" href="https://www.cauterets.com/guide-ski-a-cauterets-cirque-du-lys/" target="_blank" rel="noopener">Guide du ski <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/live/ouverture-des-pistes/" target="_blank" rel="noopener">Pistes ouvertes <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="activite">
+              <div class="img" style="--photo:url('images/lac-bleu-ilheou-carte.jpg')" role="img" aria-label="Le lac Bleu d’Ilhéou"></div>
+              <div class="corps">
+                <div class="saison">Été</div>
+                <h3>Randonnée</h3>
+                <p>Des centaines de kilomètres de sentiers : lac d’Ilhéou, vallées du Marcadau et de la Fruitière, refuges gardés… Il y en a pour tous les niveaux, de la balade en famille au sommet.</p>
+                <ul>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Lac d’Ilhéou : environ 2 h depuis le Cambasque</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Marcadau : grand plateau et refuge Wallon</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Nuit en refuge possible</li>
+                </ul>
+                <div class="liens">
+                <a class="ext" href="https://www.cauterets.com/les-activites/faire-de-la-randonnee/" target="_blank" rel="noopener">Randonnées <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/nos-tops/vallee-du-marcadau/" target="_blank" rel="noopener">Marcadau <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/nos-tops/vallee-de-la-fruitiere/" target="_blank" rel="noopener">Fruitière <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="activite">
+              <div class="img" style="--photo:url('images/thermes-cesar.jpg')" role="img" aria-label="Les thermes de César à Cauterets"></div>
+              <div class="corps">
+                <div class="saison">Toute l’année</div>
+                <h3>Thermes et bien-être</h3>
+                <p>Cauterets est une ville d’eaux depuis des siècles. Les Bains du Rocher proposent des bassins d’eau thermale intérieurs et extérieurs ; les Thermes accueillent les curistes.</p>
+                <ul>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Bains du Rocher : quelques minutes à pied</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Cures : rhumatologie et voies respiratoires</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Idéal après une journée de ski</li>
+                </ul>
+                <div class="liens">
+                <a class="ext" href="https://www.bains-rocher.fr/" target="_blank" rel="noopener">Bains du Rocher <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.thermesdecauterets.com/" target="_blank" rel="noopener">Thermes de Cauterets <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="activite">
+              <div class="img" style="--photo:url('images/cauterets-gave.jpg')" role="img" aria-label="Le gave traversant le village de Cauterets"></div>
+              <div class="corps">
+                <div class="saison">Toute l’année</div>
+                <h3>Le village</h3>
+                <p>Façades Belle Époque, ancienne gare en bois, berlingots de Cauterets à goûter et nombreux restaurants : le centre se découvre à pied, directement depuis les deux nids.</p>
+                <ul>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Commerces et restaurants à deux pas</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Animations et festivals toute l’année</li>
+                <li><svg aria-hidden="true"><use href="#fl" /></svg>Panorama du Cirque du Lys en télécabine l’été</li>
+                </ul>
+                <div class="liens">
+                <a class="ext" href="https://www.cauterets.com/la-destination/un-village-pyreneen-typique-la-vie-de-village/" target="_blank" rel="noopener">Vie de village <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/organiser-son-sejour/restaurants/" target="_blank" rel="noopener">Restaurants <span aria-hidden="true">↗</span></a>
+                <a class="ext" href="https://www.cauterets.com/agenda/" target="_blank" rel="noopener">Agenda <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
           </div>
+          <h3>Et aussi</h3>
+          <ul class="autres">
+            <li><a href="https://www.cauterets.com/les-activites/faire-des-raquettes/" target="_blank" rel="noopener">Raquettes <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.cauterets.com/les-activites/faire-de-la-luge/" target="_blank" rel="noopener">Luge <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.cauterets.com/pont-d-espagne-hiver-ski-fond-raquettes/" target="_blank" rel="noopener">Ski de fond au Pont d’Espagne <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.cauterets.com/les-activites/le-panorama-du-cirque-du-lys/" target="_blank" rel="noopener">Panorama du Cirque du Lys <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.cauterets.com/les-activites/bike-park/" target="_blank" rel="noopener">Bike park <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.cauterets.com/dormir-en-refuge/" target="_blank" rel="noopener">Dormir en refuge <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.pyrenees-parcnational.fr/" target="_blank" rel="noopener">Parc national des Pyrénées <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.cauterets.com/live/meteo/" target="_blank" rel="noopener">Météo <span aria-hidden="true">↗</span></a></li>
+          </ul>
+          <p class="source">Informations pratiques, horaires et tarifs à jour sur le site de
+            l’<a href="https://www.cauterets.com/" target="_blank" rel="noopener">office de tourisme de Cauterets</a>.</p>
           <a class="btn-resa grand" href="#reserver">Réserver mon séjour <svg>
               <use href="#fl" />
             </svg></a>
@@ -381,7 +475,19 @@
     </section>
   </main>
 
-  <footer>Les Nuits de Cauterets · Cauterets, Hautes-Pyrénées · Contact : à compléter</footer>
+  <footer>
+    <p>Les Nids de Cauterets · Cauterets, Hautes-Pyrénées · Contact : à compléter</p>
+    <p class="credits">Photos : Wikimedia Commons —
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_lac_et_gave_Gaube_(3).JPG" target="_blank" rel="noopener">Père Igor</a> (CC BY-SA 3.0),
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_lac_Gaube_(1).JPG" target="_blank" rel="noopener">Père Igor</a> (CC BY-SA 3.0),
+      <a href="https://commons.wikimedia.org/wiki/File:Lac_Bleu_d%27Ilh%C3%A9ou_(Hautes-Pyr%C3%A9n%C3%A9es)_1.jpg" target="_blank" rel="noopener">Sotos</a> (CC BY-SA 4.0),
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_(4).jpg" target="_blank" rel="noopener">Jcb-caz-11</a> (CC BY-SA 4.0),
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_65_Toits_d%27ardoise_2014.jpg" target="_blank" rel="noopener">JLPC</a>,
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_65_Gave_du_Marcadau_pr%C3%A8s_Pont_d%27Espagne_2014.jpg" target="_blank" rel="noopener">JLPC</a>,
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_Pont_sur_le_gave_2014.jpg" target="_blank" rel="noopener">JLPC</a> (CC BY-SA 3.0),
+      <a href="https://commons.wikimedia.org/wiki/File:Cauterets_IMG_9364.JPG" target="_blank" rel="noopener">Poudou99</a> (CC BY 3.0).
+    </p>
+  </footer>
 
   <script>
     (function () {
