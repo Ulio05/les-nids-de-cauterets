@@ -3,9 +3,7 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Les Nuits de Cauterets</title>
-  <meta name="claude:search"
-    content="Site vitrine élégant des Nuits de Cauterets, deux studios de vacances à louer au centre de Cauterets dans les Pyrénées : le Nid d’Isard et le Nid des Marmottes. Style éditorial inspiré des retraites de montagne, en-tête blanc avec carrés bleu foncé, grandes images, espace de réservation.">
+  <title>Les Nids de Cauterets</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,9 +24,9 @@
 
   <header>
     <div class="bar">
-      <a class="marque" href="#accueil" aria-label="Les Nuits de Cauterets, accueil">
+      <a class="marque" href="#accueil" aria-label="Les Nids de Cauterets, accueil">
         <span class="logo">Logo</span>
-        <span class="nom">Les Nuits<br>de Cauterets</span>
+        <span class="nom">Les Nids<br>de Cauterets</span>
       </a>
       <nav aria-label="Navigation principale">
         <a class="lien" href="#accueil" data-nav="accueil">Accueil</a>
@@ -376,22 +374,9 @@
         <div class="wrap">
           <div class="titre">
             <div class="etiq">Réservation</div>
-            <h1>Réserver</h1>
-            <p>Choisissez votre logement et vos dates.</p>
           </div>
         </div>
-        <div class="wrap" style="padding-bottom:2rem">
-          <h2>Le Nid d’Isard</h2>
-          <!-- AUTONOMYA : collez ici le script de réservation du Nid d’Isard, à la place du texte ci-dessous -->
-          <div class="slot" id="autonomya-nid-isard">
-            <p>Espace réservé au module de réservation Autonomya (Nid d’Isard).</p>
-          </div>
-          <h2>Le Nid des Marmottes</h2>
-          <!-- AUTONOMYA : collez ici le script de réservation du Nid des Marmottes, à la place du texte ci-dessous -->
-          <div class="slot" id="autonomya-nid-marmottes">
-            <p>Espace réservé au module de réservation Autonomya (Nid des Marmottes).</p>
-          </div>
-        </div>
+        <script src="https://les-nids-de-cauterets.booking.autonomya.fr/widget.js" defer></script>
       </div>
     </section>
   </main>
