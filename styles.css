@@ -1053,6 +1053,52 @@ footer nav.pied-nav {
         transition: none !important
     }
 }
+/* FAQ */
+.faq {
+    padding-top: 1rem;
+    padding-bottom: 5rem;
+    max-width: 900px
+}
+
+.faq details {
+    border-top: 1px solid var(--ligne);
+    padding: 1.1rem 0
+}
+
+.faq details:last-of-type {
+    border-bottom: 1px solid var(--ligne)
+}
+
+.faq summary {
+    cursor: pointer;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.45rem;
+    line-height: 1.3;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem
+}
+
+.faq summary::-webkit-details-marker {
+    display: none
+}
+
+.faq summary::after {
+    content: "+";
+    font-family: "Jost", sans-serif;
+    font-size: 1.3rem;
+    color: var(--gris)
+}
+
+.faq details[open] summary::after {
+    content: "–"
+}
+
+.faq details p {
+    margin: .7rem 0 0
+}
+
 /* Liens externes hors des cartes d’activités */
 .liens {
     display: flex;
