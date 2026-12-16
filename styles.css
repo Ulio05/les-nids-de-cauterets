@@ -838,36 +838,222 @@ nav a.lien[aria-current="page"]::before {
 
 footer {
     background: var(--marine);
-    color: #C9D6E4;
-    padding: 2.5rem 1.5rem;
-    text-align: center;
-    font-size: .8rem;
-    letter-spacing: .14em;
-    text-transform: uppercase
-}
-
-footer p {
-    color: inherit;
-    max-width: none;
-    margin: 0
-}
-
-footer .legal {
-    margin-top: .8rem;
-    font-size: .72rem
+    color: #C9D6E4
 }
 
 footer a {
     color: #fff
 }
 
-footer .credits {
-    margin: 1rem auto 0;
-    max-width: 900px;
-    font-size: .68rem;
-    letter-spacing: .04em;
+footer p {
+    color: #C9D6E4
+}
+
+.pied {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 3.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 4rem
+}
+
+@media(max-width:860px) {
+    .pied {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        padding-top: 3.5rem
+    }
+}
+
+.pied-logo {
+    display: block;
+    height: 56px;
+    width: auto;
+    filter: invert(1) brightness(2);
+    mix-blend-mode: screen;
+    margin-bottom: 1rem
+}
+
+.pied-nom {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.4rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 1rem
+}
+
+footer nav.pied-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .5rem;
+    margin: 1.5rem 0 0;
+    width: auto;
+    overflow: visible;
+    padding: 0
+}
+
+.pied-nav a {
+    text-decoration: none;
+    font-size: .78rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: #C9D6E4
+}
+
+.pied-nav a:hover {
+    color: #fff
+}
+
+.contact h2 {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: .3rem
+}
+
+.contact-intro {
+    margin-bottom: 1.5rem
+}
+
+.contact label {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    font-size: .72rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: #C9D6E4;
+    margin-bottom: 1rem
+}
+
+.champs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1rem
+}
+
+@media(max-width:560px) {
+    .champs {
+        grid-template-columns: 1fr
+    }
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    font: 400 1rem/1.5 "Jost", system-ui, sans-serif;
+    letter-spacing: normal;
     text-transform: none;
-    opacity: .7
+    color: #fff;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(201, 214, 228, .4);
+    border-radius: 0;
+    padding: .7rem .9rem;
+    width: 100%
+}
+
+.contact select option {
+    color: var(--marine)
+}
+
+.contact textarea {
+    resize: vertical;
+    min-height: 7rem
+}
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus {
+    outline: none;
+    border-color: #fff;
+    background: rgba(255, 255, 255, .1)
+}
+
+.contact [aria-invalid="true"] {
+    border-color: #F2A7A7
+}
+
+.contact .erreur {
+    font-size: .8rem;
+    letter-spacing: normal;
+    text-transform: none;
+    color: #F2A7A7;
+    min-height: 0
+}
+
+.contact .erreur:empty {
+    display: none
+}
+
+.contact button {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit
+}
+
+.contact button:disabled {
+    opacity: .6;
+    cursor: wait
+}
+
+.statut {
+    margin: 1rem 0 0;
+    color: #fff
+}
+
+.statut:empty {
+    display: none
+}
+
+.mention {
+    font-size: .8rem;
+    margin: 1rem 0 0;
+    opacity: .8
+}
+
+.piege {
+    position: absolute;
+    left: -9999px
+}
+
+.pied-bas {
+    border-top: 1px solid rgba(201, 214, 228, .2);
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 1.4rem 1.5rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem 1.8rem;
+    align-items: baseline;
+    font-size: .72rem;
+    letter-spacing: .12em;
+    text-transform: uppercase
+}
+
+.pied-bas a {
+    text-decoration: none;
+    color: #C9D6E4
+}
+
+.pied-bas a:hover {
+    color: #fff
+}
+
+.credits summary {
+    cursor: pointer
+}
+
+.credits ul {
+    list-style: none;
+    padding: 0;
+    margin: .8rem 0 0;
+    text-transform: none;
+    letter-spacing: .02em;
+    line-height: 1.8;
+    opacity: .8
 }
 
 @media(prefers-reduced-motion:reduce) {
