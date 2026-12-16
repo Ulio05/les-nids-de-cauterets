@@ -852,6 +852,15 @@ footer p {
     margin: 0
 }
 
+footer .legal {
+    margin-top: .8rem;
+    font-size: .72rem
+}
+
+footer a {
+    color: #fff
+}
+
 footer .credits {
     margin: 1rem auto 0;
     max-width: 900px;
